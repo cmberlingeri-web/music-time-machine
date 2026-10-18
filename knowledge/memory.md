@@ -14,4 +14,14 @@ When I decide something meaningful — a direction shift, a voice rule, a strate
 
 ## Decisions
 
-_(Empty for now. Entries get added as you make decisions in future sessions.)_
+## 2026-10-18 — Store renamed to Music Time Machine
+
+**What was decided:** Closed the old eBay store (handle musicshack1) and reopened it as Music Time Machine. The old store link and old item links no longer work.
+**Why:** Had to close the old store; the new name matches the brand.
+**What was rejected:** n/a
+
+## 2026-10-18 — Sales goal: 4x monthly CD sales
+
+**What was decided:** Grow from about 10–15 CDs a month to about 40–60 (quadruple). No paid ad budget, so the plan uses free channels only. Plan lives in `projects/sales-funnel/funnel.md`.
+**Why:** Current volume is too low.
+**What was rejected:** Paid ads (no budget for now).
