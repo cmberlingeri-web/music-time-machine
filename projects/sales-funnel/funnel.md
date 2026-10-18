@@ -2,7 +2,7 @@
 
 **Goal:** 10–15 CDs a month → 40–60 a month. That's about 10–15 a week.
 **Budget:** $0. Free channels only.
-**Starting point:** 30 followers, store not split by genre, ~990 CDs listed.
+**Starting point:** 30 followers, store not split by genre, ~1,120 CDs listed.
 
 ## The math
 
@@ -22,10 +22,10 @@ With 30 followers, your own posts won't move the number on their own yet. The fr
 
 ## Stage 1 — Get found (eBay search)
 
-From the July listings export (the old store, so check whether the new store carries the same titles over):
+From the 2026-10-17 listings export (1,121 CDs):
 
-- 84 CD titles start with "Music Cd –" or say "Used." Buyers don't search for either. Example: `Music Cd – Tesla – Psychotic Supper. Used.`
-- 235 CD titles have no year.
+- 83 CD titles start with "Music Cd –" or say "Used." Buyers don't search for either. Example: `Music Cd – Tesla – Psychotic Supper. Used.`
+- 238 CD titles have no year.
 - Some titles have misspellings that kill search. Example: "Glenn Fry", which should be "Glenn Frey."
 
 **Better title format:** `Artist – Album (CD, Year, Label)`. Condition goes in the condition field, not the title.
@@ -38,7 +38,7 @@ Rebuild the store categories: **Rock, Pop**, then whatever comes next by volume.
 
 ## Stage 3 — Close the sale
 
-- **Send offers to watchers.** In the old store, 121 CD listings had 185 watchers between them. Those are people who looked and didn't buy. eBay lets you send them a discount offer. This is the cheapest sale you'll make. Do it every week.
+- **Send offers to watchers.** As of 2026-10-17, 128 CD listings have 195 watchers between them. Those are people who looked and didn't buy. eBay lets you send them a discount offer. This is the cheapest sale you'll make. Do it every week.
 - **Buy-more-save-more.** Mention it in every post and every listing description: buy 2, 5% off. Buy 3, 10% off. Buy 4, 15% off.
 - **Spotlight sets of 3–4 by one artist** (U2, R.E.M., Aerosmith, Madonna). A set is built for the 10% and 15% tiers.
 

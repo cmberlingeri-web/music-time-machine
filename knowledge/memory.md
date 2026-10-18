@@ -16,7 +16,7 @@ When I decide something meaningful — a direction shift, a voice rule, a strate
 
 ## 2026-10-18 — Store renamed to Music Time Machine
 
-**What was decided:** Closed the old eBay store (handle musicshack1) and reopened it as Music Time Machine at https://www.ebay.com/str/musictimemachine. The old store link and old item links no longer work.
+**What was decided:** Closed the old eBay store (handle musicshack1) and reopened it as Music Time Machine at https://www.ebay.com/str/musictimemachine. The old store link no longer works. Item numbers carried over unchanged, so item links still work.
 **Why:** Had to close the old store; the new name matches the brand.
 **What was rejected:** n/a
 
